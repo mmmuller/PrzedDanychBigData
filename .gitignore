@@ -32,3 +32,10 @@ __pycache__
 ### Terraform
 .terraform.lock.hcl
 .terraform
+*.tfstate
+*.tfstate.backup
+terraform.tfvars
+
+### Build artifacts
+labs/lambda/lambda_definition.zip
+labs/terraform.zip
